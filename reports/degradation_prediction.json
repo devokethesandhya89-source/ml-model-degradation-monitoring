@@ -1,0 +1,12 @@
+{
+    "model": "LogisticRegression",
+    "source_window": "2017-09",
+    "forecast_window": "2017-10",
+    "source_records": 393,
+    "degradation_probability": 0.9967097038200352,
+    "risk_threshold": 0.5,
+    "predicted_degradation": true,
+    "risk_level": "High",
+    "training_windows": 29,
+    "interpretation": "Exploratory forecast from historical monthly evaluation windows. This is not a real-time production prediction."
+}

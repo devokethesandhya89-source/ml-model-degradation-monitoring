@@ -1,0 +1,27 @@
+/* Keep the original light JSON panel */
+.swagger-ui .highlight-code,
+.swagger-ui pre,
+.swagger-ui .microlight {
+    background-color: #ffffff !important;
+    color: #222222 !important;
+}
+
+/* JSON keys */
+.swagger-ui .microlight .hljs-attr {
+    color: #17365d !important;
+}
+
+/* JSON string values */
+.swagger-ui .microlight .hljs-string {
+    color: #176b3a !important;
+}
+
+/* JSON numbers */
+.swagger-ui .microlight .hljs-number {
+    color: #a04400 !important;
+}
+
+/* JSON punctuation */
+.swagger-ui .microlight .hljs-punctuation {
+    color: #333333 !important;
+}

@@ -1,0 +1,89 @@
+{
+    "model": "LogisticRegression",
+    "evaluation": "Chronological 80/20 holdout",
+    "target_definition": "Whether the next eligible window's F1 score is at least 0.05 below baseline F1.",
+    "baseline_f1": 0.7285868816992821,
+    "degradation_threshold": 0.05,
+    "minimum_records": 100,
+    "feature_columns": [
+        "records",
+        "actual_cancellation_rate",
+        "predicted_cancellation_rate",
+        "f1_score",
+        "recall",
+        "month_number"
+    ],
+    "training_windows": 23,
+    "holdout_windows": 6,
+    "training_class_counts": {
+        "0": 16,
+        "1": 7
+    },
+    "holdout_class_counts": {
+        "0": 1,
+        "1": 5
+    },
+    "holdout_metrics": {
+        "accuracy": 0.8333333333333334,
+        "balanced_accuracy": 0.9,
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1_score": 0.8888888888888888,
+        "roc_auc": 1.0,
+        "confusion_matrix": [
+            [
+                1,
+                0
+            ],
+            [
+                1,
+                4
+            ]
+        ]
+    },
+    "holdout_predictions": [
+        {
+            "source_window": "2017-03",
+            "target_window": "2017-04",
+            "actual_degradation": 0,
+            "predicted_degradation": 0,
+            "degradation_probability": 0.45415317915614944
+        },
+        {
+            "source_window": "2017-04",
+            "target_window": "2017-05",
+            "actual_degradation": 1,
+            "predicted_degradation": 0,
+            "degradation_probability": 0.47223884898763857
+        },
+        {
+            "source_window": "2017-05",
+            "target_window": "2017-06",
+            "actual_degradation": 1,
+            "predicted_degradation": 1,
+            "degradation_probability": 0.6079921913125513
+        },
+        {
+            "source_window": "2017-06",
+            "target_window": "2017-07",
+            "actual_degradation": 1,
+            "predicted_degradation": 1,
+            "degradation_probability": 0.7608970083114619
+        },
+        {
+            "source_window": "2017-07",
+            "target_window": "2017-08",
+            "actual_degradation": 1,
+            "predicted_degradation": 1,
+            "degradation_probability": 0.8725816656673248
+        },
+        {
+            "source_window": "2017-08",
+            "target_window": "2017-09",
+            "actual_degradation": 1,
+            "predicted_degradation": 1,
+            "degradation_probability": 0.9675174691841107
+        }
+    ],
+    "limitation": "The chronological holdout contains only 6 windows. Treat this historical forecast model as exploratory, not as an autonomous production alert."
+}

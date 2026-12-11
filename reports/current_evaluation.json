@@ -1,0 +1,13 @@
+{
+    "test_records": 23878,
+    "metrics": {
+        "accuracy": 0.7688248597034928,
+        "precision": 0.7001512001512001,
+        "recall": 0.759430094300943,
+        "f1_score": 0.7285868816992821
+    },
+    "baseline_f1": 0.7285868816992821,
+    "f1_drop": 0.0,
+    "threshold": 0.05,
+    "degradation_detected": false
+}

@@ -1,0 +1,178 @@
+{
+    "comparison_type": "offline_historical",
+    "total_records": 119390,
+    "reference_records": 95512,
+    "current_records": 23878,
+    "features_checked": 18,
+    "drifted_features": 15,
+    "p_value_threshold": 0.05,
+    "features": [
+        {
+            "feature": "lead_time",
+            "reference_records": 95512,
+            "current_records": 23878,
+            "ks_statistic": 0.22414984504564872,
+            "p_value": 0.0,
+            "drift_detected": true
+        },
+        {
+            "feature": "arrival_date_year",
+            "reference_records": 95512,
+            "current_records": 23878,
+            "ks_statistic": 0.8240116425161236,
+            "p_value": 0.0,
+            "drift_detected": true
+        },
+        {
+            "feature": "arrival_date_week_number",
+            "reference_records": 95512,
+            "current_records": 23878,
+            "ks_statistic": 0.3774290141552894,
+            "p_value": 0.0,
+            "drift_detected": true
+        },
+        {
+            "feature": "adr",
+            "reference_records": 95512,
+            "current_records": 23878,
+            "ks_statistic": 0.40264050590501715,
+            "p_value": 0.0,
+            "drift_detected": true
+        },
+        {
+            "feature": "total_of_special_requests",
+            "reference_records": 95512,
+            "current_records": 23878,
+            "ks_statistic": 0.12310495016333028,
+            "p_value": 9.306017708490197e-253,
+            "drift_detected": true
+        },
+        {
+            "feature": "agent",
+            "reference_records": 81718,
+            "current_records": 21332,
+            "ks_statistic": 0.10400511636825685,
+            "p_value": 8.973670055725444e-160,
+            "drift_detected": true
+        },
+        {
+            "feature": "stays_in_week_nights",
+            "reference_records": 95512,
+            "current_records": 23878,
+            "ks_statistic": 0.07720495853924114,
+            "p_value": 1.7835216757974397e-99,
+            "drift_detected": true
+        },
+        {
+            "feature": "stays_in_weekend_nights",
+            "reference_records": 95512,
+            "current_records": 23878,
+            "ks_statistic": 0.06322765725772672,
+            "p_value": 7.849266843682653e-67,
+            "drift_detected": true
+        },
+        {
+            "feature": "arrival_date_day_of_month",
+            "reference_records": 95512,
+            "current_records": 23878,
+            "ks_statistic": 0.06307060892872096,
+            "p_value": 1.6770769413021888e-66,
+            "drift_detected": true
+        },
+        {
+            "feature": "adults",
+            "reference_records": 95512,
+            "current_records": 23878,
+            "ks_statistic": 0.06224348772929056,
+            "p_value": 8.861786837697417e-65,
+            "drift_detected": true
+        },
+        {
+            "feature": "previous_cancellations",
+            "reference_records": 95512,
+            "current_records": 23878,
+            "ks_statistic": 0.06040078733562282,
+            "p_value": 5.058110357429658e-61,
+            "drift_detected": true
+        },
+        {
+            "feature": "children",
+            "reference_records": 95508,
+            "current_records": 23878,
+            "ks_statistic": 0.03737480206574095,
+            "p_value": 1.2782292546046193e-23,
+            "drift_detected": true
+        },
+        {
+            "feature": "days_in_waiting_list",
+            "reference_records": 95512,
+            "current_records": 23878,
+            "ks_statistic": 0.033880559510846786,
+            "p_value": 1.7417804032226313e-19,
+            "drift_detected": true
+        },
+        {
+            "feature": "required_car_parking_spaces",
+            "reference_records": 95512,
+            "current_records": 23878,
+            "ks_statistic": 0.012940782310076226,
+            "p_value": 0.003301319986108014,
+            "drift_detected": true
+        },
+        {
+            "feature": "booking_changes",
+            "reference_records": 95512,
+            "current_records": 23878,
+            "ks_statistic": 0.011621576346427687,
+            "p_value": 0.011395149255693628,
+            "drift_detected": true
+        },
+        {
+            "feature": "is_repeated_guest",
+            "reference_records": 95512,
+            "current_records": 23878,
+            "ks_statistic": 0.008166513108300522,
+            "p_value": 0.15556754034848452,
+            "drift_detected": false
+        },
+        {
+            "feature": "previous_bookings_not_canceled",
+            "reference_records": 95512,
+            "current_records": 23878,
+            "ks_statistic": 0.005706089287209948,
+            "p_value": 0.5607563533698403,
+            "drift_detected": false
+        },
+        {
+            "feature": "babies",
+            "reference_records": 95512,
+            "current_records": 23878,
+            "ks_statistic": 0.0011202780802411771,
+            "p_value": 1.0,
+            "drift_detected": false
+        }
+    ],
+    "target_drift": {
+        "available": true,
+        "reference_distribution": {
+            "0": 0.6391238797219198,
+            "1": 0.36087612027808025
+        },
+        "current_distribution": {
+            "0": 0.5914230672585644,
+            "1": 0.40857693274143564
+        },
+        "proportion_changes": {
+            "0": -0.047700812463355335,
+            "1": 0.04770081246335539
+        },
+        "interpretation": "Descriptive comparison of target proportions. Review large changes; this is not a significance test."
+    },
+    "notes": [
+        "Historical offline drift analysis.",
+        "Arrival dates are not actual booking creation dates.",
+        "Target distribution is monitored separately.",
+        "Statistical significance does not always mean practical importance.",
+        "Multiple testing correction is not applied."
+    ]
+}

@@ -1,0 +1,147 @@
+{
+    "baseline_f1": 0.7285868816992821,
+    "threshold": 0.05,
+    "minimum_records": 100,
+    "months_evaluated": 35,
+    "alerts_count": 12,
+    "alerts": [
+        {
+            "month": "2015-08",
+            "records": 3247,
+            "baseline_f1": 0.7285868816992821,
+            "current_f1": 0.645381984036488,
+            "f1_drop": 0.0832,
+            "threshold": 0.05,
+            "degradation_detected": true,
+            "severity": "WARNING"
+        },
+        {
+            "month": "2016-05",
+            "records": 5023,
+            "baseline_f1": 0.7285868816992821,
+            "current_f1": 0.6661411115490737,
+            "f1_drop": 0.0624,
+            "threshold": 0.05,
+            "degradation_detected": true,
+            "severity": "WARNING"
+        },
+        {
+            "month": "2016-06",
+            "records": 4552,
+            "baseline_f1": 0.7285868816992821,
+            "current_f1": 0.6736927442237536,
+            "f1_drop": 0.0549,
+            "threshold": 0.05,
+            "degradation_detected": true,
+            "severity": "WARNING"
+        },
+        {
+            "month": "2016-07",
+            "records": 4453,
+            "baseline_f1": 0.7285868816992821,
+            "current_f1": 0.6455460305628028,
+            "f1_drop": 0.083,
+            "threshold": 0.05,
+            "degradation_detected": true,
+            "severity": "WARNING"
+        },
+        {
+            "month": "2016-08",
+            "records": 4585,
+            "baseline_f1": 0.7285868816992821,
+            "current_f1": 0.5498466257668712,
+            "f1_drop": 0.1787,
+            "threshold": 0.05,
+            "degradation_detected": true,
+            "severity": "HIGH"
+        },
+        {
+            "month": "2016-09",
+            "records": 4993,
+            "baseline_f1": 0.7285868816992821,
+            "current_f1": 0.5619402985074626,
+            "f1_drop": 0.1666,
+            "threshold": 0.05,
+            "degradation_detected": true,
+            "severity": "HIGH"
+        },
+        {
+            "month": "2016-10",
+            "records": 5221,
+            "baseline_f1": 0.7285868816992821,
+            "current_f1": 0.5694501018329939,
+            "f1_drop": 0.1591,
+            "threshold": 0.05,
+            "degradation_detected": true,
+            "severity": "HIGH"
+        },
+        {
+            "month": "2017-05",
+            "records": 5006,
+            "baseline_f1": 0.7285868816992821,
+            "current_f1": 0.6230529595015576,
+            "f1_drop": 0.1055,
+            "threshold": 0.05,
+            "degradation_detected": true,
+            "severity": "WARNING"
+        },
+        {
+            "month": "2017-06",
+            "records": 4060,
+            "baseline_f1": 0.7285868816992821,
+            "current_f1": 0.5301322880940715,
+            "f1_drop": 0.1985,
+            "threshold": 0.05,
+            "degradation_detected": true,
+            "severity": "HIGH"
+        },
+        {
+            "month": "2017-07",
+            "records": 4038,
+            "baseline_f1": 0.7285868816992821,
+            "current_f1": 0.4435564435564436,
+            "f1_drop": 0.285,
+            "threshold": 0.05,
+            "degradation_detected": true,
+            "severity": "HIGH"
+        },
+        {
+            "month": "2017-08",
+            "records": 3417,
+            "baseline_f1": 0.7285868816992821,
+            "current_f1": 0.26337448559670784,
+            "f1_drop": 0.4652,
+            "threshold": 0.05,
+            "degradation_detected": true,
+            "severity": "HIGH"
+        },
+        {
+            "month": "2017-09",
+            "records": 393,
+            "baseline_f1": 0.7285868816992821,
+            "current_f1": 0.0,
+            "f1_drop": 0.7286,
+            "threshold": 0.05,
+            "degradation_detected": true,
+            "severity": "HIGH"
+        }
+    ],
+    "skipped_months": [
+        {
+            "month": "2014-11",
+            "records": 1,
+            "reason": "Below minimum record count"
+        },
+        {
+            "month": "2015-02",
+            "records": 44,
+            "reason": "Below minimum record count"
+        },
+        {
+            "month": "2015-03",
+            "records": 85,
+            "reason": "Below minimum record count"
+        }
+    ],
+    "note": "Exploratory offline evaluation. Arrival dates are approximations, not actual booking creation dates."
+}
